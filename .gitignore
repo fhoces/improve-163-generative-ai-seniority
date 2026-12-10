@@ -1,0 +1,11 @@
+improved/out/
+improved/test/data/
+data/
+*.csv
+*.tsv
+*.zip
+*.parquet
+*.rds
+*.RData
+*.pdf
+*.png
