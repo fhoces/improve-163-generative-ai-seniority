@@ -5,8 +5,8 @@
 | Study | Generative AI as Seniority-Biased Technological Change: Evidence from U.S. Resume and Job Posting Data |
 | Authors | Seyed M. Hosseini and Guy Lichtinger, working paper |
 | Version used | Version of December 1, 2026 (first version August 31, 2025) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code exists, the data are commercial, so it cannot be run to the paper's result; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code exists, the data are commercial, so it cannot be run to the paper's result; mark "our code" |
 | Date | 9 December 2026 |
 | Done by | Claude Opus 5.5, as the agent that wrote the code and as a second agent that advised it and checked the work, under the census project's improvement protocol |
 | Cost | 8.88 dollars at list prices (writing the code and its test 4.65; search for materials, advice and checks 4.23). Writing the improvement plan cost 5.57 more (two plans: the first on the May version, then one on the December version) |
@@ -16,7 +16,7 @@ The paper documents its method in detail, but the authors published no code and 
 written from the December 2026 version, for the whole chain to the paper's main output: from resume positions and job
 postings to a firm panel of junior and senior employment, the classification of postings that seek workers to build
 generative AI into the firm ("integrators"), and the triple-difference of equation 7 (Figure 4, panel (a)). The data
-are sold by a vendor, so the code has run only on made-up files, and the score rises from 3 to 4 of 7, not higher.
+are sold by a vendor, so the code has run only on made-up files, and the score rises from 2 to 3 of 6, not higher.
 
 ## 2. What the authors published
 The paper, in several versions, and no code or data. Searched on 9 December 2026: both authors' websites and code
